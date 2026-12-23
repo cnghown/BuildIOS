@@ -1,0 +1,6 @@
+<linker>
+	<assembly fullname="spine-unity">
+		<type fullname="Spine.Unity.BlendModeMaterials" preserve="nothing" serialized="true"/>
+		<type fullname="Spine.Unity.BlendModeMaterials/ReplacementMaterial" preserve="nothing" serialized="true"/>
+	</assembly>
+</linker>
